@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Aalert Services - Dealership</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Aalert Services</h1>
+    <nav>
+      <a href="dealership.html">Dealership</a>
+      <a href="cleaning.html">Cleaning</a>
+      <a href="towing.html">Towing</a>
+    </nav>
+  </header>
+
+  <main>
+    <section>
+      <h2>Dealership</h2>
+      <p>We provide quality vehicles and equipment at fair prices. Whether you’re looking for a reliable car or specialized equipment, Aalert Services has you covered.</p>
+      <ul>
+        <li>Wide selection of cars and trucks</li>
+        <li>Financing options available</li>
+        <li>Trusted by local buyers and businesses</li>
+      </ul>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Aalert Services</p>
+  </footer>
+</body>
+</html>
